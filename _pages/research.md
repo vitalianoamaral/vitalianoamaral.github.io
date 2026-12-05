@@ -35,7 +35,9 @@ knapsack problems.* Optimization Methods and Software, 1–19. [https://doi.org/
 
 
 
-## Submitted articles
+## Submitted articles and preprints
+
+1. **Calderón, L. S. C., Ascona, J. F. M., Amaral, V. S., & Souza, D. R.** *A block coordinate descent method for nonconvex multiobjective optimization under Hölder continuity* [preprint](https://arxiv.org/abs/2611.33441)
 
 1. **Vitaliano S. Amaral, Felipe Lara, Cristian Vega** *Block Coordinate Descent Methods for Nonconvex Nonsmooth
 Optimization with Applications*. (2026).   
@@ -54,10 +56,12 @@ Sissy S. Souza.** *Hybrid Proximal Point Method with Partial Derivative-Free Str
 # Research in mathematics education
 ## Published articles
 
+1. **Amaral. V. S.; TRAVAGLIA, MARCOS; SOUSA, A. W. N.** *Análise de erros de medida em uma aula de campo de trigonometria: uma aplicação do cálculo diferencial na estimativa de medidas inacessíveis.* Boletim Cearense de Educação e História da Matemática , v. 13, p. 1, 2026
+
 1. **Amaral, Vitaliano; PlacidoO, Thiago; Travaglia, Marcos.** *Conectando teoria e prática no ensino de matemática no ensino médio através do método da secante.* PROFESSOR DE MATEMÁTICA ONLINE, v. 13, p. 1, 2025. [https://doi.org/10.21711/2319023x2025/pmo1302](https://doi.org/10.21711/2319023x2025/pmo1302)
    
 ## Submitted articles
 
-2. **V. S. Amaral, A. W. N. Sousa, M. V. Travaglia.** *APROFUNDANDO ERROS DE MEDIDA EM UMA AULA DE CAMPO DE TRIGONOMETRIA: UMA APLICAÇÃO DO CÁLCULO DIFERENCIAL NA ESTIMATIVA DE MEDIDAS INACESSÍVEIS* (2026)
+
 
 ---
